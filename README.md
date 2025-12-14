@@ -1,8 +1,11 @@
 
 #### Swift UI Example
 
-### Home Screen
-![Preview View](./home.png)
+<p align="center">
+  <img src="./home.png" width="40%" />
+  <img src="./user.png" width="40%" />
+</p>
 
-### Users Screen
-![Preview View](./user.png)
+<p align="center">
+  <strong>Home</strong> &nbsp;&nbsp;&nbsp;&nbsp; <strong>Users</strong>
+</p>

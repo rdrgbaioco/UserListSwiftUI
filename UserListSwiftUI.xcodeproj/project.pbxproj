@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		977C46342EEA819E0012634E /* code.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = code.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		977C46342EEA819E0012634E /* UserListSwiftUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UserListSwiftUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		977C46362EEA819E0012634E /* code */ = {
+		977C46362EEA819E0012634E /* UserListSwiftUI */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = code;
+			path = UserListSwiftUI;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		977C462B2EEA819E0012634E = {
 			isa = PBXGroup;
 			children = (
-				977C46362EEA819E0012634E /* code */,
+				977C46362EEA819E0012634E /* UserListSwiftUI */,
 				977C46352EEA819E0012634E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		977C46352EEA819E0012634E /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				977C46342EEA819E0012634E /* code.app */,
+				977C46342EEA819E0012634E /* UserListSwiftUI.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		977C46332EEA819E0012634E /* code */ = {
+		977C46332EEA819E0012634E /* UserListSwiftUI */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 977C463F2EEA819F0012634E /* Build configuration list for PBXNativeTarget "code" */;
+			buildConfigurationList = 977C463F2EEA819F0012634E /* Build configuration list for PBXNativeTarget "UserListSwiftUI" */;
 			buildPhases = (
 				977C46302EEA819E0012634E /* Sources */,
 				977C46312EEA819E0012634E /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				977C46362EEA819E0012634E /* code */,
+				977C46362EEA819E0012634E /* UserListSwiftUI */,
 			);
-			name = code;
+			name = UserListSwiftUI;
 			packageProductDependencies = (
 			);
 			productName = code;
-			productReference = 977C46342EEA819E0012634E /* code.app */;
+			productReference = 977C46342EEA819E0012634E /* UserListSwiftUI.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 977C462F2EEA819E0012634E /* Build configuration list for PBXProject "code" */;
+			buildConfigurationList = 977C462F2EEA819E0012634E /* Build configuration list for PBXProject "UserListSwiftUI" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				977C46332EEA819E0012634E /* code */,
+				977C46332EEA819E0012634E /* UserListSwiftUI */,
 			);
 		};
 /* End PBXProject section */
@@ -313,7 +313,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		977C462F2EEA819E0012634E /* Build configuration list for PBXProject "code" */ = {
+		977C462F2EEA819E0012634E /* Build configuration list for PBXProject "UserListSwiftUI" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				977C463D2EEA819F0012634E /* Debug */,
@@ -322,7 +322,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		977C463F2EEA819F0012634E /* Build configuration list for PBXNativeTarget "code" */ = {
+		977C463F2EEA819F0012634E /* Build configuration list for PBXNativeTarget "UserListSwiftUI" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				977C46402EEA819F0012634E /* Debug */,
